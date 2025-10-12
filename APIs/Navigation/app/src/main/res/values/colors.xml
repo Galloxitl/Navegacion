@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_100">#FFE1BEE7</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Neubrutalism Colors -->
+    <color name="neubrutalism_primary">#FF00FF00</color>
+    <color name="neubrutalism_secondary">#FFFF00FF</color>
+    <color name="neubrutalism_accent">#FF00FFFF</color>
+    <color name="neubrutalism_background">#FFFFFF</color>
+    <color name="neubrutalism_text">#000000</color>
+    <color name="neubrutalism_border">#000000</color>
+    <color name="neubrutalism_shadow">#000000</color>
+</resources>
